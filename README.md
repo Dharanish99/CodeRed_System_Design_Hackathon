@@ -1,4 +1,7 @@
 # SALESTORM — CodeRed
+
+[**Project and demo guide**](docs/PROJECT_GUIDE.md)
+
 > **SYSCRAFTERS 2026 System Design Hackathon — Final Submission**
 
 ---
